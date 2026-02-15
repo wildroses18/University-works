@@ -1,0 +1,174 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="25.0.3">
+  <diagram name="Страница — 1" id="8JHdWuJhVrvXTuWH7blz">
+    <mxGraphModel dx="1301" dy="585" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-1" value="" style="html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.cloud;fontColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="291" y="338" width="126" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-2" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.community;" parent="1" vertex="1">
+          <mxGeometry x="69.5" y="200.61" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-3" value="" style="html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link_edge;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="423" y="346" as="sourcePoint" />
+            <mxPoint x="580" y="283" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="464" y="315" />
+              <mxPoint x="486" y="317" />
+              <mxPoint x="513" y="332" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-4" value="" style="html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link_edge;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="424" y="370" as="sourcePoint" />
+            <mxPoint x="663" y="410" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="487" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-6" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.business_center;" parent="1" vertex="1">
+          <mxGeometry x="659" y="386" width="90" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-9" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=130;" parent="1" vertex="1">
+          <mxGeometry x="209" y="253" width="45" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-11" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=75;" parent="1" vertex="1">
+          <mxGeometry x="246.21999999999997" y="378.67" width="19.78" height="69.33" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-12" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.radio_tower;" parent="1" vertex="1">
+          <mxGeometry x="183" y="393" width="33" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-25" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Филиал,&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Ленинградская область&lt;/font&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="28" y="272.5" width="153" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-26" value="Штаб - квартира,&lt;div&gt;Московская область&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="577.5" y="311.13" width="131" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-28" value="APM водителей" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="19" y="380.84" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-31" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Профнет, 10 Гбит/c, резерв&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=0;" parent="1" vertex="1">
+          <mxGeometry x="496" y="460.34" width="132" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-34" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Ростелеком, 1 Гбит/c, основной&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=30;" parent="1" vertex="1">
+          <mxGeometry x="162" y="278" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-35" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.community;" parent="1" vertex="1">
+          <mxGeometry x="452" y="538" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-36" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=150;" parent="1" vertex="1">
+          <mxGeometry x="435" y="394" width="30" height="137" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-37" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22fontColor%3D%230066CC%3BverticalAlign%3Dtop%3BverticalLabelPosition%3Dbottom%3BlabelPosition%3Dcenter%3Balign%3Dcenter%3Bhtml%3D1%3BoutlineConnect%3D0%3BfillColor%3D%23CCCCCC%3BstrokeColor%3D%236881B3%3BgradientColor%3Dnone%3BgradientDirection%3Dnorth%3BstrokeWidth%3D2%3Bshape%3Dmxgraph.networks.community%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22360%22%20y%3D%22450%22%20width%3D%2270%22%20height%3D%2270%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22fontColor%3D%230066CC%3BverticalAlign%3Dtop%3BverticalLabelPosition%3Dbottom%3BlabelPosition%3Dcenter%3Balign%3Dcenter%3Bhtml%3D1%3BoutlineConnect%3D0%3BfillColor%3D%23CCCCCC%3BstrokeColor%3D%236881B3%3BgradientColor%3Dnone%3BgradientDirection%3Dnorth%3BstrokeWidth%3D2%3Bshape%3Dmxgraph.networks.community%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22360%22%20y%3D%22450%22%20width%3D%2270%22%20height%3D%2270%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=150;" parent="1" vertex="1">
+          <mxGeometry x="405" y="413" width="30" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-38" value="Дата-центр,&lt;div&gt;Ленинградская область&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="412" y="608" width="150" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-39" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.mobile;" parent="1" vertex="1">
+          <mxGeometry x="63" y="327.13" width="27.5" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-40" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=120;" parent="1" vertex="1">
+          <mxGeometry x="131.99999999999997" y="361.17" width="19.78" height="69.33" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-42" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Ростелеком, 10 Гбит/c, основной&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=50;" parent="1" vertex="1">
+          <mxGeometry x="407" y="452.67" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-43" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;МГТС, 10 Гбит/c, резерв&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=60;" parent="1" vertex="1">
+          <mxGeometry x="339" y="482.67" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-44" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.community;" parent="1" vertex="1">
+          <mxGeometry x="301" y="561" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-45" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.community;" parent="1" vertex="1">
+          <mxGeometry x="166.22" y="550" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-46" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22fontColor%3D%230066CC%3BverticalAlign%3Dtop%3BverticalLabelPosition%3Dbottom%3BlabelPosition%3Dcenter%3Balign%3Dcenter%3Bhtml%3D1%3BoutlineConnect%3D0%3BfillColor%3D%23CCCCCC%3BstrokeColor%3D%236881B3%3BgradientColor%3Dnone%3BgradientDirection%3Dnorth%3BstrokeWidth%3D2%3Bshape%3Dmxgraph.networks.community%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22360%22%20y%3D%22450%22%20width%3D%2270%22%20height%3D%2270%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22fontColor%3D%230066CC%3BverticalAlign%3Dtop%3BverticalLabelPosition%3Dbottom%3BlabelPosition%3Dcenter%3Balign%3Dcenter%3Bhtml%3D1%3BoutlineConnect%3D0%3BfillColor%3D%23CCCCCC%3BstrokeColor%3D%236881B3%3BgradientColor%3Dnone%3BgradientDirection%3Dnorth%3BstrokeWidth%3D2%3Bshape%3Dmxgraph.networks.community%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22360%22%20y%3D%22450%22%20width%3D%2270%22%20height%3D%2270%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=-135;" parent="1" vertex="1">
+          <mxGeometry x="251" y="401" width="30" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-47" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22fontColor%3D%230066CC%3BverticalAlign%3Dtop%3BverticalLabelPosition%3Dbottom%3BlabelPosition%3Dcenter%3Balign%3Dcenter%3Bhtml%3D1%3BoutlineConnect%3D0%3BfillColor%3D%23CCCCCC%3BstrokeColor%3D%236881B3%3BgradientColor%3Dnone%3BgradientDirection%3Dnorth%3BstrokeWidth%3D2%3Bshape%3Dmxgraph.networks.community%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22360%22%20y%3D%22450%22%20width%3D%2270%22%20height%3D%2270%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22fontColor%3D%230066CC%3BverticalAlign%3Dtop%3BverticalLabelPosition%3Dbottom%3BlabelPosition%3Dcenter%3Balign%3Dcenter%3Bhtml%3D1%3BoutlineConnect%3D0%3BfillColor%3D%23CCCCCC%3BstrokeColor%3D%236881B3%3BgradientColor%3Dnone%3BgradientDirection%3Dnorth%3BstrokeWidth%3D2%3Bshape%3Dmxgraph.networks.community%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22360%22%20y%3D%22450%22%20width%3D%2270%22%20height%3D%2270%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=90;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="263" y="470.17" width="146" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-48" value="Склад" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="166.22" y="627" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-49" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Ростелеком, 200 Мбит/c&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=75;" parent="1" vertex="1">
+          <mxGeometry x="308" y="466" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-50" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Ростелеком, 200 Мбит/c&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=-45;" parent="1" vertex="1">
+          <mxGeometry x="171.5" y="458.34" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-51" value="Точка присутствия" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="271" y="635" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-52" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;100 Мбит/c&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=5;" parent="1" vertex="1">
+          <mxGeometry x="111" y="352.13" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3xSjJnblUgUEQb1AdDSr-53" value="&lt;font size=&quot;1&quot;&gt;Оператор&lt;/font&gt;&lt;div&gt;&lt;font size=&quot;1&quot;&gt;мобильной связи&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&quot;МТС&quot;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=0;" parent="1" vertex="1">
+          <mxGeometry x="83" y="406" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-1" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.community;" vertex="1" parent="1">
+          <mxGeometry x="236.22" y="80" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-2" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=-195;" vertex="1" parent="1">
+          <mxGeometry x="291" y="200.61" width="36.42" height="151.52" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-3" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Ростелеком, 1 Гбит/c, основной&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=65;" vertex="1" parent="1">
+          <mxGeometry x="263" y="253" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-4" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Филиал,&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Свердловская область&lt;/font&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="197.5" y="159.61" width="149" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-5" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.community;" vertex="1" parent="1">
+          <mxGeometry x="460.72" y="80" width="70" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-6" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=-135;" vertex="1" parent="1">
+          <mxGeometry x="418.79" y="206" width="36.42" height="151.52" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-7" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Ростелеком, 1 Гбит/c, основной&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=-50;" vertex="1" parent="1">
+          <mxGeometry x="337" y="236" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-8" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;Филиал,&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;Новгородская область&lt;/font&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="424" y="159.61" width="146" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-11" value="APM&amp;nbsp;&lt;div&gt;сотрудника поддержки&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="12.75" y="531" width="144" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-12" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.mobile;" vertex="1" parent="1">
+          <mxGeometry x="71" y="470.17" width="27.5" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-13" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=60;" vertex="1" parent="1">
+          <mxGeometry x="136.10999999999999" y="438.67" width="19.78" height="69.33" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-14" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;100 Мбит/c&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=-45;" vertex="1" parent="1">
+          <mxGeometry x="132" y="481" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-15" value="" style="html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link_edge;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="100" height="100" relative="1" as="geometry">
+            <mxPoint x="423" y="398" as="sourcePoint" />
+            <mxPoint x="639" y="461" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="446.96" y="357.52" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-16" value="" style="fontColor=#0066CC;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#CCCCCC;strokeColor=#6881B3;gradientColor=none;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.business_center;" vertex="1" parent="1">
+          <mxGeometry x="598" y="201" width="90" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-17" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Ростелеком, 1 Гбит/c, основной&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=-30;" vertex="1" parent="1">
+          <mxGeometry x="410" y="278" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-18" value="Основное здание" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="646.5" y="492.99999999999994" width="115" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ejSKpjVqFQJnuAvbc_AP-20" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;Ростелеком, 10 Гбит/c, основной&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="444" y="345" width="160" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

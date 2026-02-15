@@ -1,0 +1,170 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36" version="26.2.9">
+  <diagram name="Страница — 1" id="bf1jKKfGc0fPa9IK_HkB">
+    <mxGraphModel dx="1944" dy="819" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-1" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="816" y="718" width="28" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-2" value="Открытие сайта" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="749" y="784.5" width="162" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-3" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;entry/загрузить интерфейс&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/отобразить интерфейс поиска номеров&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;exit/сохранить данные сессии&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="-jOMKAhz9AQh-zSgj87K-2">
+          <mxGeometry y="30" width="162" height="81" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-6" value="Ввод данных для бронирования" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="935" width="140" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-7" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;entry/отображение формы выбора дат&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/ввод дат заезда и выезда&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;exit/передать данные системе&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="-jOMKAhz9AQh-zSgj87K-6">
+          <mxGeometry y="30" width="140" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-8" value="Проверка введенных дат" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="705.5" y="1098" width="249" height="153" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-9" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;entry/изменить статус проверки дат&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/запросить проверку наличия свободных номеров&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/отобразить статус проверки (загрузка)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;exit/нет свободных номеров → показать сообщение&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;exit/номера доступны → запросить контактные данные&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="-jOMKAhz9AQh-zSgj87K-8">
+          <mxGeometry y="30" width="249" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-10" value="Блок контактной информации" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="726.5" y="1290" width="207" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-11" value="&lt;div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;entry/отображение формы ввода контактной информации&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/проверить данные&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;exit/уведомить о результате проверки пользователя&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="-jOMKAhz9AQh-zSgj87K-10">
+          <mxGeometry y="30" width="207" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-12" value="Регистрация пользователя" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="712.5" y="1446" width="235" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-13" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;entry/открыть форму регистрации&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/запросить обязательные данные&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;exit/&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;показать сообщение о регистрации&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="-jOMKAhz9AQh-zSgj87K-12">
+          <mxGeometry y="30" width="235" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-14" value="Внесение пользователя в БД" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="449" y="1875" width="207" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-15" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;entry/проверить корректность данных&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/отправить данные на сервер&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;exit/показать сообщение о результате регистрации&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="-jOMKAhz9AQh-zSgj87K-14">
+          <mxGeometry y="30" width="207" height="83" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-16" value="Выбор услуг" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="1087" y="1293" width="237" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-17" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;entry/загрузить окно выбора допольнительных услуг&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/отобразить дополнительные услуги&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;exit/показать сообщение с выбранными услугами&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="-jOMKAhz9AQh-zSgj87K-16">
+          <mxGeometry y="30" width="237" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-18" value="Применение карты лояльности" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="1102" y="1446" width="207" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-19" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;entry/загрузить форму ввода данных карты&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/показать доступные скидки&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;exit/отобразить информацию о примененной скидке&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="-jOMKAhz9AQh-zSgj87K-18">
+          <mxGeometry y="30" width="207" height="87" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-20" value="Подтверждение брони" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="1102" y="1602" width="207" height="122" as="geometry">
+            <mxRectangle x="1054" y="1665" width="161" height="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-21" value="&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;entry/загрузить форму оплаты брони&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;do/сгенерировать подтверждение оплаты&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px;&quot;&gt;exit/вывод сообщения об успешной брони&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="-jOMKAhz9AQh-zSgj87K-20">
+          <mxGeometry y="30" width="207" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-22" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="1423" y="1659" width="32" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-23" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" edge="1" parent="1" source="-jOMKAhz9AQh-zSgj87K-2" target="-jOMKAhz9AQh-zSgj87K-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="955" y="786" as="sourcePoint" />
+            <mxPoint x="1005" y="736" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-24" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1425" y="1661" width="28" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-25" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="829.7" y="934.5" as="sourcePoint" />
+            <mxPoint x="829.7" y="895.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-26" value="Переход на страницу бронирования" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="-jOMKAhz9AQh-zSgj87K-25">
+          <mxGeometry x="0.3592" relative="1" as="geometry">
+            <mxPoint x="97" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-28" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="829.7" y="1098" as="sourcePoint" />
+            <mxPoint x="829.7" y="1059" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-29" value="Гость ввел данные" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="893.0000000000002" y="1082.0033333333333" as="geometry">
+            <mxPoint x="-8" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-31" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="829.7" y="1290" as="sourcePoint" />
+            <mxPoint x="829.7" y="1251" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-32" value="Свободные номера есть,&amp;nbsp;&lt;div&gt;продолжение бронирования&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="913.0000000000002" y="1271.0033333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-33" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="829.7" y="1447" as="sourcePoint" />
+            <mxPoint x="829.7" y="1408" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-34" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.002;exitY=0.483;exitDx=0;exitDy=0;startArrow=classic;startFill=1;exitPerimeter=0;" edge="1" parent="1" source="-jOMKAhz9AQh-zSgj87K-17" target="-jOMKAhz9AQh-zSgj87K-11">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="951" y="1377" as="sourcePoint" />
+            <mxPoint x="951" y="1338" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-35" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Гость есть в БД&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="961" y="1333" width="88.5" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-36" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Гостя нет в БД&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="832.9991717529297" y="1409.9959561157227" width="108" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-37" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=-0.006;exitY=0.662;exitDx=0;exitDy=0;startArrow=classic;startFill=1;exitPerimeter=0;" edge="1" parent="1" source="-jOMKAhz9AQh-zSgj87K-17">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1100.5" y="1502" as="sourcePoint" />
+            <mxPoint x="947.5" y="1502" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1057" y="1379" />
+              <mxPoint x="1057" y="1502" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-38" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1205.14" y="1446" as="sourcePoint" />
+            <mxPoint x="1205.14" y="1407" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-39" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1205.14" y="1602" as="sourcePoint" />
+            <mxPoint x="1205.14" y="1563" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-40" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1423" y="1674" as="sourcePoint" />
+            <mxPoint x="1309" y="1674" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-41" value="" style="endArrow=none;html=1;rounded=0;startArrow=classic;startFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="-jOMKAhz9AQh-zSgj87K-22">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1411" y="1174" as="sourcePoint" />
+            <mxPoint x="955" y="1173" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1442" y="1174" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-jOMKAhz9AQh-zSgj87K-42" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Свободных номеров нет&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="982.0010759626116" y="1146.999878220331" width="172" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

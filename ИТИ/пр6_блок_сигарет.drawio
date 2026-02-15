@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="25.0.3">
+  <diagram name="Страница — 1" id="y_qgAWRLVpEUdRnbo-Kl">
+    <mxGraphModel dx="1078" dy="485" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gToTdYgGI05H7sBeAzub-27" value="" style="strokeColor=#666666;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;outlineConnect=0;shadow=0;dashed=0;shape=mxgraph.rackGeneral.rackCabinet3;fillColor2=#f4f4f4;container=1;collapsible=0;childLayout=rack;allowGaps=1;marginLeft=33;marginRight=9;marginTop=21;marginBottom=22;textColor=#666666;numDisp=ascend;" parent="1" vertex="1">
+          <mxGeometry x="269" y="95" width="204" height="574" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-28" value="" style="shape=mxgraph.rack.cisco.cisco_network_access_control;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="36" width="162" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-29" value="" style="shape=mxgraph.rack.cisco.cisco_asr_1001_router;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="65" width="162" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-30" value="" style="shape=mxgraph.rack.cisco.cisco_network_access_control;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="96" width="162" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-31" value="" style="shape=mxgraph.rack.cisco.cisco_asr_1001_router;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="125" width="162" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-32" value="" style="shape=mxgraph.rack.cisco.cisco_nexus_1010_virtual_services_appliance;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="154" width="162" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-33" value="" style="shape=mxgraph.rack.cisco.cisco_nexus_1010_virtual_services_appliance;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="184" width="162" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-34" value="" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.general.1u_rack_server;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="214" width="162" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-41" value="" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.general.1u_rack_server;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="228" width="162" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-42" value="" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.general.1u_rack_server;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="243" width="162" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-43" value="" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rack.general.1u_rack_server;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="258" width="162" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-40" value="" style="shape=mxgraph.rack.cisco.cisco_physical_security_multiservice_platform_4u;html=1;labelPosition=right;align=left;spacingLeft=15;dashed=0;shadow=0;fillColor=#ffffff;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="287" width="162" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-48" value="" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rackGeneral.horRoutingBank;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="347" width="162" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="gToTdYgGI05H7sBeAzub-49" value="" style="strokeColor=#666666;html=1;labelPosition=right;align=left;spacingLeft=15;shadow=0;dashed=0;outlineConnect=0;shape=mxgraph.rackGeneral.horRoutingBank;" parent="gToTdYgGI05H7sBeAzub-27" vertex="1">
+          <mxGeometry x="33" y="451" width="162" height="88" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

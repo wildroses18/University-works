@@ -1,0 +1,37 @@
+﻿  main.cpp
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.h(20): error C2864: 'cl_base::state' : only static const integral data members can be initialized within a class
+  cl_base.cpp
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.h(20): error C2864: 'cl_base::state' : only static const integral data members can be initialized within a class
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(19): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(28): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(48): error C2143: syntax error : missing ',' before ':'
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(48): error C3531: 'child': a symbol whose type contains 'auto' must have an initializer
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(48): error C2143: syntax error : missing ';' before '{'
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(49): error C2227: left of '->name' must point to class/struct/union/generic type
+          type is 'int'
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(49): error C2440: 'return' : cannot convert from 'int' to 'cl_base *'
+          Conversion from integral type to pointer type requires reinterpret_cast, C-style cast or function-style cast
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(69): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(89): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(105): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(115): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(139): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(144): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(155): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(196): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(208): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(221): warning C4018: '<' : signed/unsigned mismatch
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.cpp(256): warning C4018: '<' : signed/unsigned mismatch
+  cl_6.cpp
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.h(20): error C2864: 'cl_base::state' : only static const integral data members can be initialized within a class
+  cl_5.cpp
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.h(20): error C2864: 'cl_base::state' : only static const integral data members can be initialized within a class
+  cl_4.cpp
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.h(20): error C2864: 'cl_base::state' : only static const integral data members can be initialized within a class
+  cl_3.cpp
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.h(20): error C2864: 'cl_base::state' : only static const integral data members can be initialized within a class
+  cl_2.cpp
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.h(20): error C2864: 'cl_base::state' : only static const integral data members can be initialized within a class
+  application.cpp
+c:\users\vladl\onedrive\рабочий стол\мирэа\ооп\кв 4\ebanina\ebanina\cl_base.h(20): error C2864: 'cl_base::state' : only static const integral data members can be initialized within a class
+  Generating Code...

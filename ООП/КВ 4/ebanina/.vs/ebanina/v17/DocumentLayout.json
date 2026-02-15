@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vladl\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041C\u0418\u0420\u042D\u0410\\\u041E\u041E\u041F\\\u041A\u0412 4\\ebanina\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0C40C9B-3A10-4FAC-9E35-C74F5CCFE9AA}|ebanina\\ebanina.vcxproj|C:\\Users\\vladl\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041C\u0418\u0420\u042D\u0410\\\u041E\u041E\u041F\\\u041A\u0412 4\\ebanina\\ebanina\\cl_base.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E0C40C9B-3A10-4FAC-9E35-C74F5CCFE9AA}|ebanina\\ebanina.vcxproj|solutionrelative:ebanina\\cl_base.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0C40C9B-3A10-4FAC-9E35-C74F5CCFE9AA}|ebanina\\ebanina.vcxproj|C:\\Users\\vladl\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041C\u0418\u0420\u042D\u0410\\\u041E\u041E\u041F\\\u041A\u0412 4\\ebanina\\ebanina\\cl_base.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E0C40C9B-3A10-4FAC-9E35-C74F5CCFE9AA}|ebanina\\ebanina.vcxproj|solutionrelative:ebanina\\cl_base.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "cl_base.cpp",
+              "DocumentMoniker": "C:\\Users\\vladl\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041C\u0418\u0420\u042D\u0410\\\u041E\u041E\u041F\\\u041A\u0412 4\\ebanina\\ebanina\\cl_base.cpp",
+              "RelativeDocumentMoniker": "ebanina\\cl_base.cpp",
+              "ToolTip": "C:\\Users\\vladl\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041C\u0418\u0420\u042D\u0410\\\u041E\u041E\u041F\\\u041A\u0412 4\\ebanina\\ebanina\\cl_base.cpp",
+              "RelativeToolTip": "ebanina\\cl_base.cpp",
+              "ViewState": "AQIAAG8AAAAAAAAAAAAAAC8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-23T19:23:37.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "cl_base.h",
+              "DocumentMoniker": "C:\\Users\\vladl\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041C\u0418\u0420\u042D\u0410\\\u041E\u041E\u041F\\\u041A\u0412 4\\ebanina\\ebanina\\cl_base.h",
+              "RelativeDocumentMoniker": "ebanina\\cl_base.h",
+              "ToolTip": "C:\\Users\\vladl\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041C\u0418\u0420\u042D\u0410\\\u041E\u041E\u041F\\\u041A\u0412 4\\ebanina\\ebanina\\cl_base.h",
+              "RelativeToolTip": "ebanina\\cl_base.h",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAgwBMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-05-23T19:23:22.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

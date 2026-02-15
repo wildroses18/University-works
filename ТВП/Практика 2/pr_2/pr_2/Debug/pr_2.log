@@ -1,0 +1,43 @@
+﻿Build started 22.09.2024 16:11:17.
+     1>Project "C:\Users\vladl\OneDrive\Рабочий стол\МИРЭА\ТВП\Практика 2\pr_2\pr_2\pr_2.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Touching "Debug\pr_2.unsuccessfulbuild".
+       ClCompile:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt main.cpp
+         main.cpp
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.h(5): error C2011: 'Graph' : 'class' type redefinition
+                 c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.h(5) : see declaration of 'Graph'
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(5): error C2027: use of undefined type 'Graph'
+                 c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.h(5) : see declaration of 'Graph'
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(5): error C2062: type 'int' unexpected
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(6): error C2143: syntax error : missing ';' before '{'
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(6): error C2447: '{' : missing function header (old-style formal list?)
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(17): error C2027: use of undefined type 'Graph'
+                 c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.h(5) : see declaration of 'Graph'
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(21): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(24): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(26): error C2065: 'g' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(31): error C2027: use of undefined type 'Graph'
+                 c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.h(5) : see declaration of 'Graph'
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(33): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(33): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(45): error C2065: 'g' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(46): error C2065: 'g' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(50): error C2027: use of undefined type 'Graph'
+                 c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.h(5) : see declaration of 'Graph'
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(52): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(55): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(57): error C2065: 'g' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(57): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(58): error C2065: 'g' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(58): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(62): error C2027: use of undefined type 'Graph'
+                 c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.h(5) : see declaration of 'Graph'
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(64): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(73): error C2065: 'n' : undeclared identifier
+     1>c:\users\vladl\onedrive\рабочий стол\мирэа\твп\практика 2\pr_2\pr_2\graph.cpp(73): fatal error C1903: unable to recover from previous error(s); stopping compilation
+     1>Done Building Project "C:\Users\vladl\OneDrive\Рабочий стол\МИРЭА\ТВП\Практика 2\pr_2\pr_2\pr_2.vcxproj" (build target(s)) -- FAILED.
+
+Build FAILED.
+
+Time Elapsed 00:00:00.23
